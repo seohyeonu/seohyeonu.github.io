@@ -1,0 +1,27 @@
+.detail{padding:clamp(2rem,5vw,4rem) 0 3rem;line-height:1.85;letter-spacing:-.022em}
+.detail .kicker{color:var(--accent-text);font-size:.97rem;font-weight:600}
+.detail p:has(>.kicker){margin:0 0 .65rem}
+.detail h1{font-size:clamp(2.1rem,5vw,3.55rem);margin:0 0 1.4rem;letter-spacing:-.055em;text-wrap:balance}
+.detail h1+p{font-size:clamp(1.1rem,2vw,1.3rem);line-height:1.72;color:var(--muted);margin-bottom:2rem}
+.detail h2{margin:0 0 1rem;padding:0;font-size:1.6rem}
+.detail .panel,.reference,.directory,.example{border-radius:22px;background:var(--paper);padding:clamp(1.25rem,3vw,2rem);margin:1.5rem 0 2.7rem}
+.detail .panel p:last-child,.reference p:last-child,.directory p{margin:0}
+.reference a,.directory a{color:var(--ink);font-weight:600;text-decoration:none;display:block;min-height:44px;line-height:1.5}
+.reference a:hover,.directory a:hover{color:var(--accent-text)}
+.comparison,.example{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.comparison{margin-bottom:2.6rem}
+.comparison .panel{margin:0;padding:1.5rem}
+.comparison h2{letter-spacing:-.035em}
+.example{display:block}
+.example p{display:flex;margin:0;text-align:center}
+.sample{width:50%;font-size:.94rem;color:var(--muted)}
+.sample+ .sample{border-left:1px solid var(--separator)}
+.sample strong{display:block;font-size:1.45rem;letter-spacing:-.04em;color:var(--ink)}
+.profile-link{display:inline-flex;align-items:center;color:white!important;background:var(--accent-fill);padding:.45rem 1.35rem;min-height:46px;border-radius:99px;text-decoration:none;margin-bottom:3rem}
+.directory{padding:0 1.5rem}
+.directory p+p{border-top:1px solid var(--fill)}
+.directory a{display:flex;position:relative;align-items:center;padding:1.55rem 1.5rem 1.55rem 0;gap:1rem;color:var(--muted);font-weight:400}
+.directory strong{color:var(--ink);min-width:6rem;font-size:1.2rem}
+.directory a:after{content:"";position:absolute;right:.3rem;top:calc(50% - 5px);width:10px;height:10px;transform:rotate(45deg);border:solid currentColor;border-width:2px 2px 0 0}
+@media(max-width:650px){.comparison{grid-template-columns:1fr}.directory a,.directory strong{display:block}.directory strong{margin-bottom:.4rem}.detail h1{font-size:2.1rem}}
+@media(prefers-reduced-motion:no-preference){.directory a,.profile-link{transition:transform .25s,color .25s}.directory a:hover{transform:translateX(3px)}.profile-link:hover{transform:translateY(-2px)}}

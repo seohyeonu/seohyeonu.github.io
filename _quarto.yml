@@ -22,7 +22,21 @@ format:
   html:
     lang: ko
     theme: cosmo
-    css: appearance-v2.css
+    css: [appearance-v2.css, sections-v3.css]
+    include-after-body:
+      text: |
+        <script>
+        // Refresh cached article HTML when following internal links.
+        document.addEventListener("DOMContentLoaded", () => {
+          for (const a of document.querySelectorAll("a[href]")) {
+            const u = new URL(a.href, document.baseURI);
+            if (u.origin === location.origin && /^\/(papers|projects|about)\.html$/.test(u.pathname) && !u.search && !u.hash) {
+              u.searchParams.set("v", "3");
+              a.href = u.href;
+            }
+          }
+        });
+        </script>
     toc: false
     anchor-sections: false
     html-math-method: katex

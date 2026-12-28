@@ -1,10 +1,23 @@
 ---
-title: About
-subtitle: seohyeonu
+pagetitle: seohyeonu
 ---
+
+::::: {.detail .about}
+[About]{.kicker}
+
+# seohyeonu
 
 자연어 처리와 정보 검색을 공부합니다. 특히 언어 모델이 검색한 자료를 바탕으로 정확한 답을 만드는 과정에 관심이 있습니다.
 
-[Study](study.qmd)에는 수학과 머신러닝 개념을 예제로 풀어 쓰고, [Papers](papers.qmd)에는 논문을 읽으며 생긴 질문을 정리합니다. [Projects](projects.qmd)에는 직접 구현하고 평가한 경험을 기록합니다.
+[GitHub ↗](https://github.com/seohyeonu){.profile-link}
 
-[GitHub ↗](https://github.com/seohyeonu)
+## 이곳에 쓰는 글
+
+::: {.directory}
+[**Study** 수학과 머신러닝 개념을 예제로 풀어 씁니다.](study.qmd)
+
+[**Papers** 논문을 읽으며 생긴 질문을 정리합니다.](papers.qmd)
+
+[**Projects** 직접 구현하고 평가한 경험을 기록합니다.](projects.qmd)
+:::
+:::::

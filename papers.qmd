@@ -1,22 +1,39 @@
 ---
-title: 검색한 문서는 어디에 쓰일까?
-subtitle: Papers · Retrieval-Augmented Generation
+pagetitle: 검색한 문서는 어디에 쓰일까?
 ---
 
-[Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401) · Lewis et al., NeurIPS 2020
+::::: {.detail .papers}
+[Papers · Natural Language Processing]{.kicker}
+
+# 검색한 문서는 어디에 쓰일까?
 
 검색기가 문서 두 개를 가져왔다고 하자. 첫 문서는 장비의 모델명을, 두 번째 문서는 그 장비의 점검 주기를 잘 설명한다. 두 정보를 한 문장에 담을 때 각 문서의 영향은 어떻게 정할까?
 
+::: {.reference}
+[Lewis et al. · NeurIPS 2020]{.kicker}
+
+[Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks ↗](https://arxiv.org/abs/2005.11401)
+:::
+
+:::: {.comparison}
+::: {.panel}
 ## RAG-Sequence
 
 문서마다 답변 **전체**의 생성 확률을 계산한다. 이 확률에 각각 검색 가중치를 곱하고 더한다. 문서 하나가 처음부터 끝까지 같은 답변을 얼마나 잘 뒷받침하는지가 중요하다.
+:::
 
+::: {.panel}
 ## RAG-Token
 
 **다음 토큰**을 예측할 때마다 문서별 생성 확률을 검색 가중치로 합친다. 모델명과 점검 주기를 생성할 때 서로 다른 문서가 더 크게 기여할 수 있다. 이때 토큰마다 새로 검색할 필요는 없다.
+:::
+::::
+
+## 수식으로 비교하기
 
 두 방식의 차이는 합산하는 순서다. 문서별 가중치를 $w_z$, 앞선 토큰과 문서 $z$가 주어졌을 때 정답 토큰의 확률을 $p_{i,z}$라 쓰면 다음과 같다.
 
 $$\underbrace{\sum_z w_z\prod_i p_{i,z}}_{\text{Sequence}}
 \qquad
 \underbrace{\prod_i\sum_z w_z p_{i,z}}_{\text{Token}}$$
+:::::
