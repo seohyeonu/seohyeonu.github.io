@@ -1,7 +1,9 @@
 project:
   type: website
+  resources: [favicon.ico, apple-touch-icon.png]
 website:
   title: seohyeonu
+  favicon: favicon.svg
   site-url: https://seohyeonu.github.io
   navbar:
     right:
@@ -23,6 +25,10 @@ format:
     lang: ko
     theme: cosmo
     css: [appearance-v2.css, sections-v3.css, listings.css]
+    include-in-header:
+      text: |
+        <link rel="icon" type="image/x-icon" sizes="16x16 32x32" href="favicon.ico">
+        <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
     include-after-body:
       text: |
         <script>

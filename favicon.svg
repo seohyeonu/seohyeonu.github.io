@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512">
+  <path fill="#00B8FA" d="M29 2Q32 .7 35 2L60 13Q64 15 60 17L35 28Q32 29.3 29 28L4 17Q0 15 4 13Z"/>
+  <path fill="#0647F9" d="M4 30L12 26.5 29 34Q32 35.3 35 34L52 26.5 60 30Q64 32 60 34L35 45Q32 46.3 29 45L4 34Q0 32 4 30Z"/>
+  <path fill="#1009E2" d="M4 47L12 43.5 29 51Q32 52.3 35 51L52 43.5 60 47Q64 49 60 51L35 62Q32 63.3 29 62L4 51Q0 49 4 47Z"/>
+</svg>
+sips -s format png favicon.svg --out ../work/icon.png; which swift; ls /opt/homebrew/lib |grep -E 'svg|cairo'
