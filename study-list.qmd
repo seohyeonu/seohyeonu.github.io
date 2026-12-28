@@ -1,7 +1,7 @@
 ---
 pagetitle: Study
 page-layout: full
-css: archive-v5.css
+css: archive-v6.css
 listing:
   contents: ["study.qmd", "study-post-*.qmd"]
   template: archive.ejs
