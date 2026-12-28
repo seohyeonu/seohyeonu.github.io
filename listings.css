@@ -1,0 +1,13 @@
+main:has(.papers) #title-block-header,
+main:has(.quarto-listing) .quarto-post .metadata{display:none}
+main:has(.quarto-listing){padding-top:clamp(3rem,7vw,6rem)}
+.quarto-listing .quarto-post{position:relative;display:block;margin:0 0 1.25rem;padding:clamp(1.4rem,4vw,2.3rem) 3.6rem clamp(1.4rem,4vw,2.3rem) clamp(1.4rem,4vw,2.3rem);background:var(--paper);border:0;border-radius:22px}
+.quarto-listing .quarto-post .body{width:100%;padding:0;margin:0}
+.quarto-listing .quarto-post h3{font-size:clamp(1.28rem,3vw,1.65rem);margin:0 0 .65rem;line-height:1.35}
+.quarto-listing .quarto-post a{color:var(--ink);text-decoration:none}
+.quarto-listing .listing-description p{color:var(--muted);font-size:1rem;margin:0;line-height:1.65}
+.quarto-listing .quarto-post:after{position:absolute;content:"";right:1.8rem;top:calc(50% - 6px);width:12px;height:12px;border:solid var(--accent-text);border-width:2px 2px 0 0;transform:rotate(45deg);pointer-events:none}
+.quarto-listing .listing-title a:after{content:"";position:absolute;inset:0;border-radius:22px}
+.quarto-listing .quarto-post:is(:hover,:focus-within) h3 a{color:var(--accent-text)}
+main a.kicker{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600}
+@media(prefers-reduced-motion:no-preference){.quarto-listing .quarto-post{transition:transform .25s}.quarto-listing .quarto-post:hover{transform:translateY(-3px)}}

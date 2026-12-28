@@ -1,7 +1,10 @@
 ---
+description: "고유벡터를 기준으로 좌표를 바꿔 행렬의 거듭제곱을 계산합니다."
 title: 대각화로 보는 행렬의 거듭제곱
 subtitle: Study · Linear Algebra
 ---
+
+[← Study 목록](study-list.qmd){.kicker}
 
 좌표가 $(1,0)$인 점에 다음 행렬을 열 번 곱하면 어디로 갈까?
 

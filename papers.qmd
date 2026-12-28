@@ -1,9 +1,11 @@
 ---
-pagetitle: 검색한 문서는 어디에 쓰일까?
+description: "RAG-Sequence와 RAG-Token이 문서별 확률을 합치는 방법을 비교합니다."
+title-block-style: none
+title: 검색한 문서는 어디에 쓰일까?
 ---
 
 ::::: {.detail .papers}
-[Papers · Natural Language Processing]{.kicker}
+[← Papers 목록](papers-list.qmd){.kicker}
 
 # 검색한 문서는 어디에 쓰일까?
 
@@ -12,7 +14,7 @@ pagetitle: 검색한 문서는 어디에 쓰일까?
 ::: {.reference}
 [Lewis et al. · NeurIPS 2020]{.kicker}
 
-[Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks ↗](https://arxiv.org/abs/2005.11401)
+[Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks ↗](https://arxiv.org/abs/2005.11401){target="_blank" rel="noopener noreferrer" aria-label="Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks 원문 (새 창)"}
 :::
 
 :::: {.comparison}

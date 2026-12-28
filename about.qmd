@@ -14,9 +14,9 @@ pagetitle: seohyeonu
 ## 이곳에 쓰는 글
 
 ::: {.directory}
-[**Study** 수학과 머신러닝 개념을 예제로 풀어 씁니다.](study.qmd)
+[**Study** 수학과 머신러닝 개념을 예제로 풀어 씁니다.](study-list.qmd)
 
-[**Papers** 논문을 읽으며 생긴 질문을 정리합니다.](papers.qmd)
+[**Papers** 논문을 읽으며 생긴 질문을 정리합니다.](papers-list.qmd)
 
 [**Projects** 직접 구현하고 평가한 경험을 기록합니다.](projects.qmd)
 :::

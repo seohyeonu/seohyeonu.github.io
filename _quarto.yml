@@ -8,9 +8,9 @@ website:
       - text: Home
         href: index.qmd
       - text: Study
-        href: study.qmd
+        href: study-list.qmd
       - text: Papers
-        href: papers.qmd
+        href: papers-list.qmd
       - text: Projects
         href: projects.qmd
       - text: About
@@ -22,7 +22,7 @@ format:
   html:
     lang: ko
     theme: cosmo
-    css: [appearance-v2.css, sections-v3.css]
+    css: [appearance-v2.css, sections-v3.css, listings.css]
     include-after-body:
       text: |
         <script>
@@ -30,8 +30,8 @@ format:
         document.addEventListener("DOMContentLoaded", () => {
           for (const a of document.querySelectorAll("a[href]")) {
             const u = new URL(a.href, document.baseURI);
-            if (u.origin === location.origin && /^\/(papers|projects|about)\.html$/.test(u.pathname) && !u.search && !u.hash) {
-              u.searchParams.set("v", "3");
+            if (u.origin === location.origin && /^\/(study|papers|projects|about)\.html$/.test(u.pathname) && !u.search && !u.hash) {
+              u.searchParams.set("v", "4");
               a.href = u.href;
             }
           }

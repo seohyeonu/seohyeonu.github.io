@@ -1,0 +1,11 @@
+---
+title: Papers
+listing:
+  contents: ["papers.qmd", "paper-post-*.qmd"]
+  type: default
+  fields: [title, description]
+  sort: "date desc"
+  sort-ui: false
+  filter-ui: false
+  page-size: 12
+---
