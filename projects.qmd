@@ -1,11 +1,12 @@
 ---
-pagetitle: Precision-RAG
+title: Precision-RAG
+categories: [NLP, RAG]
+description: 기술 문서에서 고장 원인과 조치 순서를 찾아 답하고, 답변 속 수치 오류를 평가한 프로젝트입니다.
 ---
 
 ::::: {.detail .projects}
-[Projects · Natural Language Processing]{.kicker}
+[← Projects 목록](projects-list.qmd){.kicker}
 
-# Precision-RAG
 
 기술 문서를 검색해 고장 증상의 원인과 조치 순서를 설명하는 질의응답 프로젝트다. 내가 맡은 작업은 학습 데이터 구성과 응답 평가였다.
 

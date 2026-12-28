@@ -1,0 +1,19 @@
+---
+pagetitle: Projects
+page-layout: full
+css: archive-v5.css
+listing:
+  contents: ["projects.qmd", "project-post-*.qmd"]
+  template: project-cards.ejs
+  fields: [title, description, categories]
+  sort: "date desc"
+  page-size: 12
+  sort-ui: false
+  filter-ui: false
+---
+
+::: {.archive-heading}
+# Projects
+
+직접 만든 시스템과 그 성능을 검증한 과정을 소개합니다.
+:::

@@ -14,7 +14,7 @@ website:
       - text: Papers
         href: papers-list.qmd
       - text: Projects
-        href: projects.qmd
+        href: projects-list.qmd
       - text: About
         href: about.qmd
   page-footer:
@@ -37,7 +37,7 @@ format:
           for (const a of document.querySelectorAll("a[href]")) {
             const u = new URL(a.href, document.baseURI);
             if (u.origin === location.origin && /^\/(study|papers|projects|about)\.html$/.test(u.pathname) && !u.search && !u.hash) {
-              u.searchParams.set("v", "4");
+              u.searchParams.set("v", "5");
               a.href = u.href;
             }
           }

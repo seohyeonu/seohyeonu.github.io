@@ -1,0 +1,39 @@
+```{=html}
+<div class="archive-list list">
+<% for (const [i, item] of items.entries()) {
+ const tag = (item.categories || []).join(' · ');
+%>
+<a class="archive-entry" href="<%- item.path %>">
+<div class="archive-art" aria-hidden="true">
+<svg viewBox="0 0 460 340" preserveAspectRatio="xMidYMid slice" width="100%" height="100%">
+<defs>
+<linearGradient id="bg<%=i%>" x2="1" y2="1">
+<stop stop-color="#d2f6ff"/>
+<stop offset="1" stop-color="#7fbaff"/>
+</linearGradient>
+<linearGradient id="ink<%=i%>" gradientUnits="userSpaceOnUse" x1="100" y1="45" x2="280" y2="295">
+<stop stop-color="#ffffff"/><stop offset=".45" stop-color="#b4e0ff"/><stop offset=".85" stop-color="#3578f6"/><stop offset="1" stop-color="#1333bb"/>
+</linearGradient>
+</defs>
+<rect width="460" height="340" fill="url(#bg<%=i%>)"/>
+<g transform="translate(230 170) scale(.86) translate(-230 -170)">
+<%
+function point(u,v){const z=94*Math.sin(3.6*u+1.5*v+i*0.65)*Math.cos(1.8*v);return (230+145*u-118*v).toFixed(1)+','+(164+62*u+74*v-z).toFixed(1)}
+for(let j=0;j<42;j++){const v=j/21-1;const row=[];for(let k=0;k<=42;k++)row.push(point(k/21-1,v));for(let k=42;k>=0;k--)row.push(point(k/21-1,v+1/21)); %>
+<polygon points="<%=row.join(' ')%>" fill="url(#ink<%=i%>)" stroke="#2457cc" stroke-width=".75"/>
+<% for(let k=0;k<=42;k+=2){ %>
+<polyline points="<%=point(k/21-1,v)%> <%=point(k/21-1,v+1/21)%>" stroke="#fff" stroke-width=".9"/>
+<% }} %>
+</g>
+</svg>
+</div>
+<div class="archive-copy">
+<% if(tag){ %><span class="archive-tag"><%=tag%></span><% } %>
+<h2 class="listing-title"><%=item.title%></h2>
+<div class="listing-description"><%-item.description || ''%></div>
+<span class="archive-read">프로젝트 보기 <span aria-hidden="true">→</span></span>
+</div>
+</a>
+<% } %>
+</div>
+```
