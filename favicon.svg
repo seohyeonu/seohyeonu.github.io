@@ -3,4 +3,3 @@
   <path fill="#0647F9" d="M4 30L12 26.5 29 34Q32 35.3 35 34L52 26.5 60 30Q64 32 60 34L35 45Q32 46.3 29 45L4 34Q0 32 4 30Z"/>
   <path fill="#1009E2" d="M4 47L12 43.5 29 51Q32 52.3 35 51L52 43.5 60 47Q64 49 60 51L35 62Q32 63.3 29 62L4 51Q0 49 4 47Z"/>
 </svg>
-sips -s format png favicon.svg --out ../work/icon.png; which swift; ls /opt/homebrew/lib |grep -E 'svg|cairo'
