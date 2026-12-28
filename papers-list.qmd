@@ -1,7 +1,7 @@
 ---
 pagetitle: Papers
 page-layout: full
-css: archive-v6.css
+css: archive-v7.css
 listing:
   contents: ["papers.qmd", "paper-post-*.qmd"]
   template: archive.ejs
