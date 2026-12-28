@@ -1,0 +1,238 @@
+/*
+MIT License
+
+Copyright (c) 2026 Peilin Wu
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+*/
+/* ---------- Tokens: modo claro (padrão) ---------- */
+:root {
+  color-scheme: light dark;
+
+  /* Fundos semânticos */
+  --bg: #ffffff;                    /* systemBackground */
+  --bg-2: #f2f2f7;                  /* secondarySystemBackground */
+  --bg-grouped: #f2f2f7;            /* systemGroupedBackground */
+  --bg-cell: #ffffff;               /* secondarySystemGroupedBackground */
+  --bg-elevated: #f2f2f7;           /* usado quando materiais são desligados */
+
+  /* Textos */
+  --label: #000000;
+  --label-2: rgba(60, 60, 67, 0.73);
+  --label-3: rgba(60, 60, 67, 0.3);
+  --label-4: rgba(60, 60, 67, 0.18);
+  --placeholder: rgba(60, 60, 67, 0.76);
+  --separator: rgba(60, 60, 67, 0.29);
+
+  /* Preenchimentos */
+  --fill: rgba(120, 120, 128, 0.2);
+  --fill-2: rgba(120, 120, 128, 0.12);
+  --switch-off: #e9e9eb;
+  --segment-selected: #ffffff;
+  --segment-track: rgba(118, 118, 128, 0.12);
+
+  /* Cores de sistema (azul, vermelho e laranja com os valores da Apple de antes de junho de 2025) */
+  --accent: #007aff;
+  --accent-fill: #0071ec;   /* fundo de botão prominente com texto branco (>= 4,5:1) */
+  --accent-text: #0062ce;   /* texto azul sobre claro e tinted (>= 4,5:1) */
+  --red: #ff3b30;
+  --red-fill: #de332a;      /* fundo de botão destrutivo com texto branco (>= 4,5:1) */
+  --green: #34c759;
+  --orange: #ff9500;
+  --gray: #8e8e93;
+
+  /* Materiais Liquid Glass (aproximação) */
+  --glass-bg: rgba(255, 255, 255, 0.55);
+  --glass-border: rgba(255, 255, 255, 0.6);
+  --glass-highlight: rgba(255, 255, 255, 0.7);
+
+  /* Raios e espaçamento */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Tipografia (tamanho padrão do iOS, em rem; as entrelinhas também, para crescerem com o texto) */
+  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: ui-serif, "New York", Georgia, serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --text-large-title: 2.125rem;     /* 34 pt */
+  --text-title-1: 1.75rem;          /* 28 pt */
+  --text-title-2: 1.375rem;         /* 22 pt */
+  --text-title-3: 1.25rem;          /* 20 pt */
+  --text-headline: 1.0625rem;       /* 17 pt, semibold */
+  --text-body: 1.0625rem;           /* 17 pt */
+  --text-callout: 1rem;             /* 16 pt */
+  --text-subhead: 0.9375rem;        /* 15 pt */
+  --text-footnote: 0.8125rem;       /* 13 pt */
+  --text-caption-1: 0.75rem;        /* 12 pt */
+  --text-caption-2: 0.6875rem;      /* 11 pt */
+
+  /* Movimento */
+  --ease-sheet: cubic-bezier(0.32, 0.72, 0, 1);
+  --dur-base: 0.35s;
+  --dur-fast: 0.15s;
+}
+
+/* ---------- Tokens: modo escuro (automático) ---------- */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #000000;
+    --bg-2: #1c1c1e;
+    --bg-grouped: #000000;
+    --bg-cell: #1c1c1e;
+    --bg-elevated: #1c1c1e;
+    --label: #ffffff;
+    --label-2: rgba(235, 235, 245, 0.6);
+    --label-3: rgba(235, 235, 245, 0.3);
+    --label-4: rgba(235, 235, 245, 0.16);
+    --placeholder: rgba(235, 235, 245, 0.6);
+    --separator: rgba(84, 84, 88, 0.6);
+    --fill: rgba(120, 120, 128, 0.36);
+    --fill-2: rgba(120, 120, 128, 0.24);
+    --switch-off: #39393d;
+    --segment-selected: #636366;
+    --segment-track: rgba(118, 118, 128, 0.24);
+    --accent: #0a84ff;
+    --accent-fill: #0974df;
+    --accent-text: #3f9eff;
+    --red: #ff453a;
+    --red-fill: #d83b31;
+    --green: #30d158;
+    --orange: #ff9f0a;
+    --gray: #8e8e93;
+    --glass-bg: rgba(30, 30, 32, 0.55);
+    --glass-border: rgba(255, 255, 255, 0.12);
+    --glass-highlight: rgba(255, 255, 255, 0.12);
+  }
+}
+
+/* ---------- Tokens: modo escuro (manual) ----------
+ * Apenas para pré-visualização e exemplos. A documentação recomenda não expor
+ * configuração de aparência ao usuário final dentro do app. */
+:root[data-theme="dark"] {
+  --bg: #000000;
+  --bg-2: #1c1c1e;
+  --bg-grouped: #000000;
+  --bg-cell: #1c1c1e;
+  --bg-elevated: #1c1c1e;
+  --label: #ffffff;
+  --label-2: rgba(235, 235, 245, 0.6);
+  --label-3: rgba(235, 235, 245, 0.3);
+  --label-4: rgba(235, 235, 245, 0.16);
+  --placeholder: rgba(235, 235, 245, 0.6);
+  --separator: rgba(84, 84, 88, 0.6);
+  --fill: rgba(120, 120, 128, 0.36);
+  --fill-2: rgba(120, 120, 128, 0.24);
+  --switch-off: #39393d;
+  --segment-selected: #636366;
+  --segment-track: rgba(118, 118, 128, 0.24);
+  --accent: #0a84ff;
+  --accent-fill: #0974df;
+  --accent-text: #3f9eff;
+  --red: #ff453a;
+  --red-fill: #d83b31;
+  --green: #30d158;
+  --orange: #ff9f0a;
+  --glass-bg: rgba(30, 30, 32, 0.55);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --glass-highlight: rgba(255, 255, 255, 0.12);
+}
+:root{--paper:#f5f5f7;--ink:#1d1d1f;--muted:#58585e;--bar:rgba(255,255,255,.9);--bs-body-color:var(--ink);--bs-body-bg:var(--bg)}
+@media(prefers-color-scheme:dark){
+ :root{--paper:#161618;--ink:#f5f5f7;--muted:#b9b9c1;--bar:rgba(10,10,12,.9)}
+}
+body,.navbar,.nav-footer{font-family:var(--font);color:var(--ink);background:var(--bg);word-break:keep-all;overflow-wrap:anywhere}
+body{font-size:1.0625rem;line-height:1.8;letter-spacing:-.015em}
+a,a:hover,.nav-footer a{color:var(--accent-text)}
+.navbar{background:var(--bar)!important;backdrop-filter:saturate(180%) blur(24px);-webkit-backdrop-filter:saturate(180%) blur(24px);padding:0;border-bottom:1px solid var(--fill-2)}
+.navbar-container,.nav-footer,.landing{width:min(1100px,90vw);padding:0!important;margin:auto}
+.navbar-container{min-height:64px}
+.navbar .navbar-brand,.navbar .nav-link,.navbar .navbar-toggler,.navbar #quarto-search button,.nav-footer a{color:var(--ink)!important;min-width:44px;min-height:44px;display:inline-flex;align-items:center}
+.navbar-title{font-size:1.35rem;font-weight:680;letter-spacing:-.055em}
+.navbar .nav-link{font-size:.91rem;margin:0 .48rem}
+.navbar .nav-link.active,.navbar .nav-link:hover{color:var(--accent-text)!important;font-weight:600}
+.navbar #quarto-search svg{color:var(--ink)!important}
+@media(prefers-color-scheme:light){.navbar-toggler-icon{filter:invert(1)}}
+main.content{margin:0 auto;padding:clamp(3rem,8vw,6.5rem) 0;max-width:720px;width:100%}
+main.content.column-page{max-width:none;padding:0;grid-column:screen-start/screen-end}
+#title-block-header:empty{display:none}
+h1,h2,h3,.title,.subtitle{color:var(--ink);letter-spacing:-.045em;line-height:1.22;font-weight:700}
+h1.title{font-size:clamp(2rem,5vw,3.25rem)}
+h2{border:none;font-size:1.75rem;margin-top:2.4rem}
+.subtitle,.landing p,.nav-footer,.nav-footer p{color:var(--muted);font-weight:400}
+.subtitle{font-size:1.1rem;margin-top:1rem}
+.katex-display{overflow-x:auto;overflow-y:hidden;padding:.5rem 0}
+.landing a{display:block;text-decoration:none;color:var(--ink)}
+.landing .feature{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:clamp(2.25rem,5vw,5rem) 0}
+.intro{padding-left:4%}
+.topic{font-size:1rem;font-weight:600;color:var(--accent-text);letter-spacing:-.02em}
+.feature h1{font-size:clamp(2.25rem,4.75vw,4.1rem);margin:1rem 0 1.2rem;line-height:1.15;letter-spacing:-.065em}
+.landing p{font-size:clamp(1rem,1.4vw,1.16rem);line-height:1.65;margin:0;letter-spacing:-.027em}
+.read{margin-top:1.9rem;display:inline-flex;align-items:center;gap:.6rem;padding:.5rem 1.35rem;min-height:46px;border-radius:99px;background:var(--accent-fill);color:white;font-size:1rem;font-weight:550}
+.planes{width:100%;height:auto;display:block}
+.more{padding:1rem 0 5rem}
+.more h2{font-size:clamp(1.75rem,3.3vw,2.4rem);margin:0 0 1.25rem;padding:0}
+.stories{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.stories a{position:relative;border-radius:var(--radius-lg);background:var(--paper);padding:clamp(1.5rem,3.2vw,2.6rem)}
+.stories a:after{content:"";position:absolute;top:clamp(1.95rem,3.9vw,3.15rem);right:8%;width:10px;height:10px;border-top:2px solid var(--muted);border-right:2px solid var(--muted);transform:rotate(45deg)}
+.stories h3{font-size:clamp(1.45rem,2.15vw,1.87rem);margin:.6rem 0 .8rem}
+.stories p{font-size:1.04rem}
+.nav-footer{border-top:1px solid var(--fill)}
+:focus-visible{outline:3px solid var(--accent)!important;outline-offset:3px}
+@media(max-width:991px){
+ .navbar .navbar-toggler{display:flex;justify-content:center}
+ .navbar .nav-link{display:flex}
+ .navbar-container{min-height:56px}
+ .feature p br{display:none}
+}
+@media(max-width:740px){
+ .landing .feature,.stories{grid-template-columns:1fr}
+ .intro{text-align:center;padding:0}
+ .feature h1{font-size:clamp(2rem,8.9vw,3.15rem)}
+ .feature p{max-width:23rem;margin:auto;text-wrap:balance}
+ .read{margin-top:1.25rem}
+ .planes{width:min(90%,360px);margin:1rem auto -1rem}
+ .more{padding-bottom:2rem}
+ .stories{gap:1rem}
+}
+@media(prefers-reduced-motion:no-preference){
+ .topplane,.mid,.read,.stories a,.read span{transition:transform .35s cubic-bezier(.2,.7,.25,1)}
+ @media(hover:hover){
+ .feature:hover .topplane{transform:translateY(-19px)}
+ .feature:hover .mid{transform:translateY(-9px)}
+ .feature:hover .read span{transform:translateX(4px)}
+ .stories a:hover{transform:translateY(-5px)}
+ }
+ .feature:active .read,.stories a:active{transform:scale(.98)}
+}
+@media(prefers-reduced-transparency:reduce){.navbar{background:var(--bg)!important;backdrop-filter:none;-webkit-backdrop-filter:none}}
+@media(prefers-contrast:more){:root{--muted:var(--label);--fill:var(--label)}}
+@media(min-width:992px){.navbar .navbar-toggler{display:none}}
+@media(prefers-color-scheme:dark){
+ .aa-DetachedContainer,.aa-DetachedFormContainer,.aa-Panel,.aa-Form,.aa-Input,#quarto-search-results .search-result-doc{background-color:var(--bg-cell)!important;color:var(--ink)!important}
+ .aa-Input::placeholder,#quarto-search-results .search-result-text{color:var(--muted)!important}
+}
