@@ -13,3 +13,26 @@ main.content.column-page:has(.archive-heading){background:var(--paper);padding:0
 .archive-entry:is(:hover,:focus-visible) h2.listing-title{color:var(--accent-text)}
 @media(prefers-reduced-motion:no-preference){.archive-entry h2.listing-title{transition:color .2s}}
 @media(max-width:600px){.archive-list a.archive-entry{padding:1rem 2.1rem 1rem 1.15rem}.archive-entry:after{right:1.1rem}.archive-heading p{font-size:1rem}}
+
+/* Shared archive backdrop */
+main.content.column-page:has(.archive-heading){
+  --sky:rgba(99,177,255,.21);
+  --iris:rgba(155,133,246,.17);
+  --mist:rgba(255,255,255,.52);
+  background-image:
+    radial-gradient(ellipse 70% 78% at 19% 6%,var(--mist),transparent 85%),
+    radial-gradient(ellipse 76% 60% at 79% 113%,transparent 74%,var(--mist) 74.3%,transparent 93%),
+    radial-gradient(ellipse 62% 95% at 102% 6%,var(--sky),transparent 85%),
+    radial-gradient(ellipse 60% 78% at 68% 80%,var(--iris),transparent 90%),
+    radial-gradient(ellipse 55% 68% at 0% 95%,var(--sky),transparent 92%);
+}
+@media(prefers-color-scheme:dark){
+  main.content.column-page:has(.archive-heading){
+    --sky:rgba(46,111,177,.23);
+    --iris:rgba(102,80,171,.19);
+    --mist:rgba(150,178,225,.055);
+  }
+}
+@media(prefers-contrast:more), (forced-colors:active){
+  main.content.column-page:has(.archive-heading){background-image:none}
+}
