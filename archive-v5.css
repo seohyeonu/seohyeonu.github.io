@@ -1,0 +1,29 @@
+main.content.column-page:has(.archive-heading){background:var(--paper);padding:0 0 clamp(5rem,12vw,10rem);min-height:76vh}
+.archive-heading,.archive-list{width:min(90%,1040px);margin-inline:auto}
+.archive-heading{padding:clamp(3rem,6.6vw,5.5rem) 0 clamp(1.8rem,4vw,3rem)}
+.archive-heading h1{font-size:clamp(3.2rem,6.6vw,4.85rem);line-height:1.04;letter-spacing:-.065em;margin:0 0 .8rem;font-weight:720}
+.archive-heading p{color:var(--muted);font-size:clamp(1.06rem,2.2vw,1.38rem);line-height:1.5;letter-spacing:-.035em;margin:0;text-wrap:balance}
+.archive-list{display:grid;gap:1.6rem}
+.archive-list a.archive-entry{display:grid;grid-template-columns:46% 1fr;overflow:hidden;border-radius:26px;background:var(--bg);text-decoration:none;color:var(--ink);box-shadow:0 4px 20px #00000006}
+.archive-art{position:relative;min-height:clamp(300px,33vw,365px);overflow:hidden}
+.archive-art svg{position:absolute;inset:0;display:block}
+.archive-copy{align-self:center;padding:clamp(1.8rem,4vw,3.4rem)}
+.archive-tag,.archive-read{font-size:.96rem;font-weight:600;color:var(--accent-text)}
+.archive-copy h2.listing-title{color:var(--ink);font-size:clamp(1.65rem,3.2vw,2.25rem);font-weight:700;line-height:1.23;letter-spacing:-.05em;margin:.7rem 0 .85rem;padding:0;border:0;text-wrap:balance}
+.archive-copy .listing-description,.archive-copy p{color:var(--muted);font-size:1.05rem;line-height:1.6;letter-spacing:-.025em;margin:0;text-wrap:pretty}
+.archive-read{display:inline-flex;gap:.5rem;align-items:center;margin-top:1.6rem}
+.archive-read span{font-size:1.25rem}
+@media(max-width:720px){
+.archive-list a.archive-entry{grid-template-columns:100%;border-radius:22px}
+.archive-art{min-height:0;aspect-ratio:1.65;max-height:310px}
+.archive-art svg{background:#b7d9ff}
+.archive-copy{padding:1.45rem}
+.archive-read{margin-top:1rem}
+.archive-heading p{text-wrap:pretty}
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+.archive-entry,.archive-read span,.archive-art svg{transition:transform .35s ease}
+.archive-entry:hover{transform:translateY(-3px)}
+.archive-entry:hover svg{transform:scale(1.035)}
+.archive-entry:hover .archive-read span{transform:translateX(4px)}
+}

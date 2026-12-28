@@ -1,11 +1,19 @@
 ---
-title: Study
+pagetitle: Study
+page-layout: full
+css: archive-v5.css
 listing:
   contents: ["study.qmd", "study-post-*.qmd"]
-  type: default
+  template: archive.ejs
   fields: [title, description]
   sort: "date desc"
   sort-ui: false
   filter-ui: false
   page-size: 12
 ---
+
+::: {.archive-heading}
+# Study
+
+선형대수부터 머신러닝까지, 예제로 풀어보는 개념 노트.
+:::
