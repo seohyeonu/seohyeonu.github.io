@@ -1,0 +1,28 @@
+project:
+  type: website
+website:
+  title: seohyeonu
+  site-url: https://seohyeonu.github.io
+  navbar:
+    right:
+      - text: Home
+        href: index.qmd
+      - text: Study
+        href: study.qmd
+      - text: Papers
+        href: papers.qmd
+      - text: Projects
+        href: projects.qmd
+      - text: About
+        href: about.qmd
+  page-footer:
+    left: "© seohyeonu"
+    right: "[GitHub ↗](https://github.com/seohyeonu)"
+format:
+  html:
+    lang: ko
+    theme: cosmo
+    css: style.css
+    toc: false
+    anchor-sections: false
+    html-math-method: katex

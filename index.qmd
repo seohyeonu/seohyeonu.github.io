@@ -1,0 +1,34 @@
+---
+pagetitle: Home
+page-layout: full
+title-block-banner: false
+---
+
+```{=html}
+<div class="cover">
+<a class="leadstory" href="study.html">
+<div><small>STUDY &nbsp; / &nbsp; LINEAR ALGEBRA</small>
+<h1>대각화로 보는<br>행렬의 거듭제곱</h1>
+<p>같은 변환을 여러 번 적용하면 벡터는 어디로 갈까?<br>고유벡터를 기준으로 좌표를 바꿔 그 과정을 따라가 본다.</p>
+<strong>글 읽기 &nbsp; ↗</strong></div>
+<canvas width="1100" height="760" aria-label="적갈색 곡선이 겹쳐 만든 두 개의 봉우리"></canvas></a>
+<div class="rule"><h2>Latest entries</h2><small>DECEMBER 2026</small></div>
+<a class="entry" href="papers.html"><small>PAPERS</small><div><h3>RAG 논문 읽기 — 검색한 문서는 어디에 쓰일까?</h3><p>RAG-Sequence와 RAG-Token이 문서별 확률을 합치는 방법</p></div><span>↗</span></a>
+<a class="entry" href="projects.html"><small>PROJECTS</small><div><h3>Precision-RAG</h3><p>기술 문서 질의응답에서 숫자 하나의 오류를 찾는 방법</p></div><span>↗</span></a>
+</div>
+<script>
+const c=document.querySelector('.cover canvas'),ctx=c.getContext('2d');
+ctx.scale(2,2);
+ctx.strokeStyle='#91391f';ctx.lineWidth=.95;
+for(let i=0;i<=90;i++){
+ const t=i/90;
+ ctx.beginPath();
+ for(let x=0;x<=550;x++){
+ const a=(x-175-105*t)/92,b=(x-395+65*t)/80;
+ const y=170+190*t-148*Math.exp(-a*a-5*t*t)-156*Math.exp(-b*b-7*(t-.65)**2)+21*Math.sin(x/66+t*4);
+ ctx.lineTo(x,y)
+ }
+ ctx.stroke()
+}
+</script>
+```

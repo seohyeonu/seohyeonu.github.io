@@ -1,0 +1,30 @@
+:root{--paper:#faf7ef;--ink:#29251f;--red:#943e27;--line:#cec6b8;--serif:Georgia,"AppleMyungjo","Batang","Noto Serif CJK KR",serif}
+body,.navbar,.nav-footer{background:var(--paper)!important;color:var(--ink);font-family:Arial,"Apple SD Gothic Neo",sans-serif;word-break:keep-all}
+.navbar{padding:0;border-bottom:1px solid var(--ink)}
+.navbar-container,.cover,.nav-footer{width:min(1120px,90vw);margin:auto;padding:0!important}
+.navbar-container{min-height:86px}
+.navbar-title{font:bold 38px Georgia;letter-spacing:-2px}
+.navbar-title:after{content:".";color:var(--red)}
+.navbar a,.cover a{color:var(--ink);text-decoration:none}
+.nav-link{font-size:15px;margin:0 9px}
+.navbar a:hover,.navbar .active,.cover a:hover h1,.cover a:hover h3,a,strong,small{color:var(--red)!important}
+main.content{line-height:1.9;padding-bottom:45px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.045em}
+h2{border:none}
+.cover{line-height:1.5}
+.leadstory{display:grid;grid-template-columns:1fr 1.05fr;gap:5%;align-items:center;padding:35px 0 55px}
+canvas{width:100%;background:#f0e7d6;display:block}
+small{font:bold 12px/1.6 'Courier New',monospace;letter-spacing:1.4px}
+.cover h1{font-size:clamp(40px,4.5vw,64px);line-height:1.21;margin:20px 0}
+.cover p{font-size:16px;line-height:1.8;color:#635d54}
+.cover strong{display:inline-block;border-bottom:1px solid;padding-bottom:4px;font-size:14px;margin-top:10px}
+.rule,.entry{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding:24px 0}
+.rule{border-top:2px solid;padding:17px 0}
+.rule h2{font:italic 34px Georgia;margin:0;padding:0}
+.entry small{width:17%}
+.entry div{flex:1}
+.entry h3{font-size:25px;margin:0}
+.entry p{margin:7px 0 0;font-size:15px}
+.entry span{font-size:24px}
+.nav-footer{border-top:1px solid var(--ink)}
+@media(max-width:800px){.leadstory{grid-template-columns:1fr;gap:24px;padding:14px 0 32px}canvas{height:190px}.entry{display:block}.entry h3{margin-top:8px;font-size:22px}.entry span{display:none}.rule h2{font-size:26px}.rule small{font-size:10px}.navbar-title{font-size:32px}.leadstory br:not(h1 br){display:none}.navbar-container{min-height:68px}}
